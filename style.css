@@ -168,6 +168,21 @@ header.scrolled .logo img{height:48px}
 .review .who small{display:block;color:var(--muted);font-size:14px}
 @media(max-width:900px){.reviews{grid-template-columns:1fr}}
 
+.reviews.duo{grid-template-columns:repeat(2,1fr)}
+.review.google p{font-size:16.5px}
+.rtop{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.stars{color:#E2A93B;font-size:20px;letter-spacing:3px;line-height:1}
+.gsrc{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:700;color:var(--muted)}
+.gsrc .g{width:22px;height:22px;border-radius:50%;background:#fff;border:1px solid var(--line);display:inline-flex;align-items:center;justify-content:center;font-weight:800;font-size:13px;color:#4285F4}
+.gfoot{display:flex;justify-content:center;margin-top:28px}
+.gbtn{display:inline-flex;align-items:center;gap:12px;background:#fff;border:1.5px solid var(--line);border-radius:999px;padding:14px 24px;font-weight:800;min-height:52px;transition:border-color .2s,transform .2s}
+.gbtn:hover{border-color:var(--blue);transform:translateY(-2px)}
+.gbtn .stars{font-size:18px}
+.fine{font-size:13px;color:#CDBDB0;margin-top:10px!important}
+.more-towns{margin-top:18px!important;color:var(--muted);font-size:16px}
+.more-towns a{color:var(--blue);font-weight:800;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:900px){.reviews.duo{grid-template-columns:1fr}}
+
 /* werkgebied */
 .gebied{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .gebied .wrap{display:grid;grid-template-columns:1.4fr 1fr;gap:56px;padding-top:72px;padding-bottom:72px;align-items:start}
