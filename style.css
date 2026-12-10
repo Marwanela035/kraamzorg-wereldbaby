@@ -322,3 +322,8 @@ footer{background:#2A1C14;color:#CDBBAD;font-size:15px}
 [dir=rtl] .portrait .ini{font-size:84px}
 .lang-switch a[lang=ar]{font-family:'Tajawal','Noto Kufi Arabic',sans-serif}
 [dir=rtl] .page-hero h1 em,[dir=rtl] .hero h1 em,[dir=rtl] .h2 em,[dir=rtl] .quote{font-style:normal}
+
+/* smalle schermen: lange knoppen en formulieren */
+.hero .wrap>*,.cols>*,.apply>*{min-width:0}
+input,textarea{min-width:0;width:100%}
+@media(max-width:560px){.btn{white-space:normal;text-align:center}}
