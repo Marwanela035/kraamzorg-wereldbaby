@@ -80,11 +80,11 @@ header.scrolled .logo img{height:48px}
 .stats strong{display:block;font-family:'Fraunces',serif;font-size:30px;font-weight:600;color:var(--blue);line-height:1.1}
 .stats span{font-size:14px;color:var(--muted);font-weight:600}
 .hero-img{position:relative}
-.hero-img .frame{border-radius:240px 240px 32px 32px;overflow:hidden;background:linear-gradient(180deg,var(--pink-soft),var(--blue-soft));aspect-ratio:4/5;box-shadow:var(--shadow);border:10px solid #fff}
+.hero-img .frame{border-radius:50%;aspect-ratio:1/1;filter:drop-shadow(0 22px 44px rgba(43,33,28,.18))}
 .hero-img img{width:100%;height:100%;object-fit:cover;display:block}
 .float{position:absolute;background:#fff;border-radius:20px;padding:14px 18px;box-shadow:var(--shadow);display:flex;gap:12px;align-items:center;max-width:260px}
-.float.one{left:-28px;bottom:48px}
-.float.two{right:-18px;top:56px}
+.float.one{left:-28px;bottom:22%}
+.float.two{right:-18px;bottom:-6px}
 .float .ic{width:44px;height:44px;border-radius:50%;display:flex;align-items:center;justify-content:center}
 .float.one .ic{background:var(--pink-soft);color:var(--pink-deep)}
 .float.two .ic{background:var(--blue-soft);color:var(--blue)}
@@ -92,7 +92,7 @@ header.scrolled .logo img{height:48px}
 .float strong{display:block;font-size:15px;color:var(--ink)}
 @media(max-width:900px){
  .hero .wrap{grid-template-columns:1fr;padding-top:40px;gap:48px}
- .float.one{left:8px}.float.two{right:8px}
+ .float.one{left:8px;bottom:72px}.float.two{right:8px;bottom:-18px}
  .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 
