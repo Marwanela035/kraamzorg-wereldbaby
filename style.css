@@ -186,10 +186,10 @@ header.scrolled .logo img{height:48px}
 .more-towns a{color:var(--blue);font-weight:800;text-decoration:underline;text-underline-offset:3px}
 @media(max-width:900px){.reviews.duo{grid-template-columns:1fr}}
 
-.car{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:50% 50%;border-radius:22px;margin-top:28px;box-shadow:var(--shadow)}
+.car{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:50% 50%;border-radius:22px;margin:0 0 32px;box-shadow:var(--shadow)}
 /* werkgebied */
 .gebied{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.gebied .wrap{display:grid;grid-template-columns:1.4fr 1fr;gap:56px;padding-top:72px;padding-bottom:72px;align-items:start}
+.gebied .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;padding-top:72px;padding-bottom:72px;align-items:start}
 .towns{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
 .towns .chip svg{color:var(--pink-deep)}
 .partners{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:22px}
