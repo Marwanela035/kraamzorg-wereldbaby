@@ -10,12 +10,12 @@
 <link href="../favicon.png" rel="icon"/>
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&amp;family=Nunito+Sans:wght@400;600;700;800&amp;display=swap" rel="stylesheet"/>
-<link rel="alternate" hreflang="nl" href="https://marwanela035.github.io/kraamzorg-wereldbaby/index.html">
-<link rel="alternate" hreflang="en" href="https://marwanela035.github.io/kraamzorg-wereldbaby/en/index.html">
-<link rel="alternate" hreflang="tr" href="https://marwanela035.github.io/kraamzorg-wereldbaby/tr/index.html">
-<link rel="alternate" hreflang="ar" href="https://marwanela035.github.io/kraamzorg-wereldbaby/ar/index.html">
+<link rel="alternate" hreflang="nl" href="https://marwanela035.github.io/kraamzorg-wereldbaby/">
+<link rel="alternate" hreflang="en" href="https://marwanela035.github.io/kraamzorg-wereldbaby/en/">
+<link rel="alternate" hreflang="tr" href="https://marwanela035.github.io/kraamzorg-wereldbaby/tr/">
+<link rel="alternate" hreflang="ar" href="https://marwanela035.github.io/kraamzorg-wereldbaby/ar/">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@500;600;700&family=Tajawal:wght@400;500;700;800&display=swap">
-<link href="../style.css?v=1796942217" rel="stylesheet"/>
+<link href="../style.css?v=1796944010" rel="stylesheet"/>
 </head>
 <body>
 <div class="topbar">
@@ -206,8 +206,8 @@
 <div class="reveal">
 <p class="eyebrow">أعضاء في</p>
 <div class="partners">
-<div><img alt="Kraamzorg 1op1" onerror="this.replaceWith('Kraamzorg 1op1')" src="https://kraamzorg-wereldbaby.nl/wp-content/uploads/2022/07/logo-Kraamzorg1op1.png"/></div>
-<div><img alt="Kraammarkt" onerror="this.replaceWith('Kraammarkt')" src="https://kraamzorg-wereldbaby.nl/wp-content/uploads/2022/07/kraammarkt-logo_DEF.png.webp"/></div>
+<div><img alt="Kraamzorg 1op1" onerror="this.replaceWith('Kraamzorg 1op1')" src="../partner-kraamzorg1op1.png"/></div>
+<div><img alt="Kraammarkt" onerror="this.replaceWith('Kraammarkt')" src="../partner-kraammarkt.png"/></div>
 </div>
 <div class="verz"><svg aria-hidden="true" fill="none" height="22" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="22"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10"></path><path d="m9 12 2 2 4-4"></path></svg>متعاقدون مع جميع شركات التأمين الصحي الهولندية</div>
 <img alt="سيارة Kraamzorg Wereldbaby" class="car" height="679" loading="lazy" src="../auto-wereldbaby.jpg" width="1086"/>
@@ -275,14 +275,15 @@
 <div><span class="ic"><svg aria-hidden="true" fill="none" height="22" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="22"><rect height="16" rx="2" width="18" x="3" y="4"></rect><path d="M7 9h10M7 13h6"></path></svg></span><span><small>رقم غرفة التجارة</small>98110640</span></div>
 </div>
 </div>
-<form class="reveal" onsubmit="event.preventDefault();this.querySelector('button').textContent='شكرًا لك، سنتواصل معك قريبًا!'">
+<form action="/contact.php" class="reveal" data-error="لم يتم الإرسال. حاولي مرة أخرى أو راسلينا على info@kraamzorg-wereldbaby.nl." data-form="contact" data-thanks="تم إرسال رسالتك. سنتواصل معك في أقرب وقت ممكن." data-thanks-title="شكرًا لك!" id="formulier" method="post">
+<input name="formulier" type="hidden" value="contact"/><input name="terug" type="hidden" value="/ar/index.html"/><div aria-hidden="true" class="hp"><label>Website<input autocomplete="off" name="website" tabindex="-1" type="text"/></label></div>
 <h3>أرسلي لنا رسالة</h3>
 <div class="row">
-<label>اسمك<input autocomplete="name" required="" type="text"/></label>
-<label>بريدك الإلكتروني<input autocomplete="email" required="" type="email"/></label>
+<label>اسمك<input autocomplete="name" maxlength="150" name="naam" required="" type="text"/></label>
+<label>بريدك الإلكتروني<input autocomplete="email" maxlength="150" name="email" required="" type="email"/></label>
 </div>
-<label>الموضوع<input type="text"/></label>
-<label>رسالتك (اختياري)<textarea rows="4"></textarea></label>
+<label>الموضوع<input maxlength="200" name="onderwerp" type="text"/></label>
+<label>رسالتك (اختياري)<textarea maxlength="5000" name="bericht" rows="4"></textarea></label>
 <button type="submit">إرسال الرسالة</button>
 <p class="note">تفضّلين التسجيل مباشرة؟ <a href="https://kraamzorgwereldbaby.mijngeboortezorg.nl">اضغطي هنا للتسجيل</a></p>
 </form>
@@ -300,6 +301,7 @@
 <a aria-label="Instagram" href="https://www.instagram.com/kraamzorgwereldbaby"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24" width="18"><rect height="18" rx="5" width="18" x="3" y="3"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" fill="currentColor" r="1"></circle></svg></a>
 <a aria-label="TikTok" href="https://www.tiktok.com/@kraamzorgwereldbaby"><svg aria-hidden="true" fill="currentColor" height="18" viewbox="0 0 24 24" width="18"><path d="M16.6 5.8A4.3 4.3 0 0 1 15.5 3h-3.1v12.4a2.6 2.6 0 1 1-1.8-2.5V9.7a5.7 5.7 0 1 0 4.9 5.7V9.1a7.4 7.4 0 0 0 4.3 1.4V7.4a4.3 4.3 0 0 1-3.2-1.6z"></path></svg></a>
 <a aria-label="واتساب" href="https://wa.me/31638680201"><svg aria-hidden="true" fill="currentColor" height="18" viewbox="0 0 24 24" width="18"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1s-.5-.1-.7.1-.8 1-1 1.2-.4.2-.7.1a8.2 8.2 0 0 1-4-3.5c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6a1.1 1.1 0 0 0-.8.4 3.4 3.4 0 0 0-1 2.5 5.9 5.9 0 0 0 1.2 3.1 13.4 13.4 0 0 0 5.2 4.6c1.9.8 2.7.9 3.6.7a3.1 3.1 0 0 0 2-1.4 2.5 2.5 0 0 0 .2-1.4c-.1-.1-.3-.2-.6-.4zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"></path></svg></a>
+<a aria-label="البريد الإلكتروني" href="mailto:info@kraamzorg-wereldbaby.nl"><svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18"><rect height="16" rx="2" width="20" x="2" y="4"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></svg></a>
 </div>
 </div>
 <div>
@@ -317,8 +319,8 @@
 </div>
 <div class="bottom">
 <div class="wrap">
-<span>© 2026 Kraamzorg Wereldbaby · Wereld Baby B.V. · غرفة التجارة ⁦98110640⁩</span>
-<span>⁦W. Dreesweg 6, 1314 VB Almere⁩</span>
+<span>© 2026 Kraamzorg Wereldbaby · Wereld Baby B.V. · غرفة التجارة ⁦98110640⁩ · ⁦W. Dreesweg 6, 1314 VB Almere⁩</span>
+<span><a href="mailto:info@kraamzorg-wereldbaby.nl">info@kraamzorg-wereldbaby.nl</a> · <a href="tel:+31638680201">⁦06 38680201⁩</a></span>
 </div>
 </div>
 </footer>
@@ -334,6 +336,20 @@
  if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return}
  var io=new IntersectionObserver(function(entries){entries.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}})},{threshold:.12,rootMargin:'0px 0px -40px 0px'});
  els.forEach(function(e){io.observe(e)});
+})();
+(function(){
+ var q=new URLSearchParams(location.search), demo=/github[.]io$/.test(location.hostname);
+ document.querySelectorAll('form[data-form]').forEach(function(f){
+  function ok(){var d=document.createElement('div');d.className='form-ok';d.setAttribute('role','status');
+   d.innerHTML='<div class="ok-ic"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></div>';
+   var h=document.createElement('h3');h.textContent=f.dataset.thanksTitle;var p=document.createElement('p');p.textContent=f.dataset.thanks;d.appendChild(h);d.appendChild(p);
+   f.innerHTML='';f.appendChild(d);}
+  if(q.get('f')===f.dataset.form){
+   if(q.get('verzonden')==='1') ok();
+   else if(q.get('fout')==='1'){var e=document.createElement('p');e.className='form-err';e.setAttribute('role','alert');e.textContent=f.dataset.error;var bt=f.querySelector('button');bt.parentNode.insertBefore(e,bt);}
+  }
+  if(demo) f.addEventListener('submit',function(ev){ev.preventDefault();ok();});
+ });
 })();
 </script>
 </body>

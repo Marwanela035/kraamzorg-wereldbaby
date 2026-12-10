@@ -187,6 +187,13 @@ header.scrolled .logo img{height:48px}
 @media(max-width:900px){.reviews.duo{grid-template-columns:1fr}}
 
 .car{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:50% 50%;border-radius:22px;margin:28px 0 0;box-shadow:var(--shadow)}
+.hp{position:absolute!important;left:-9999px;width:1px;height:1px;overflow:hidden}
+.form-ok{text-align:center;padding:24px 8px}
+.form-ok .ok-ic{width:64px;height:64px;border-radius:50%;background:var(--blue-soft);color:var(--blue);display:flex;align-items:center;justify-content:center;margin:0 auto 16px}
+.form-ok h3{margin-bottom:8px}
+.form-ok p{color:var(--muted)}
+.form-err{color:#9B2C2C;font-weight:700;font-size:15px}
+.bottom a:hover{color:#fff}
 /* werkgebied */
 .gebied{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .gebied .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;padding-top:72px;padding-bottom:72px;align-items:start}
